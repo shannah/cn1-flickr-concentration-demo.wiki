@@ -14,5 +14,12 @@ https://gist.github.com/shannah/9f121884fc0efb1bb779
 https://raw.githubusercontent.com/shannah/cn1-flickr-concentration-demo/master/res/theme/card-back-1024x1024.png[Download card back image]
 
 == Step 4: 
+
+image::https://cloud.githubusercontent.com/assets/2677562/9506808/12f3329a-4bff-11e5-9827-2ee21b0e36ec.png[]
+
+Now add the flip transition
+
+https://gist.github.com/shannah/922a0c2cea51dd900d99
+
 Final Step:  Completed App
 https://gist.github.com/shannah/53b881b1da73787948df
