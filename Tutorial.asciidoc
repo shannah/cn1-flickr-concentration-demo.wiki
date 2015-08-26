@@ -21,5 +21,9 @@ Now add the flip transition
 
 https://gist.github.com/shannah/922a0c2cea51dd900d99
 
+== Step 5: Load images from Flickr
+
+https://gist.github.com/shannah/d7147e5a30254578c216
+
 Final Step:  Completed App
 https://gist.github.com/shannah/53b881b1da73787948df
