@@ -11,7 +11,7 @@ https://gist.github.com/shannah/bd5a8398bb680538f99b
 
 https://gist.github.com/shannah/9f121884fc0efb1bb779
 
-Card back image: https://raw.githubusercontent.com/shannah/cn1-flickr-concentration-demo/master/res/theme/card-back-1024x1024.png[Download]
+Card back image: image::https://github.com/shannah/cn1-flickr-concentration-demo/blob/master/res/theme/card-back-1024x1024.png?raw=true[]
 
 == Step 4: 
 Final Step:  Completed App
