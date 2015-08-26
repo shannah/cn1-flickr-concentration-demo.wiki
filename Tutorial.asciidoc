@@ -25,5 +25,10 @@ https://gist.github.com/shannah/922a0c2cea51dd900d99
 
 https://gist.github.com/shannah/d7147e5a30254578c216
 
-Final Step:  Completed App
+== Step 6: Add Game Logic
+
+https://gist.github.com/shannah/cae28bbfcb1e7e8bbdfd
+
+== Final Step:  Completed App
+
 https://gist.github.com/shannah/53b881b1da73787948df
